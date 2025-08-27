@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Odin";
+    src: url("./site-content/Norse-Bold.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+
+#image-container {
+    width: min(996px, 50vw);
+    height: 100%;
+    background-color: yellow;
+    /* display: flex; */
+
+}
+
+#image-main {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+#logo-container {
+    width: min(996px, 50vw);
+    height: 10%;
+    margin-top: min(200px, 40%);
+    background-color: black;
+    opacity: 20%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo-desc {
+    font-size: 5em;
+    font-family: "Odin", sans-serif;
+    color: white;
+    opacity: 100%;
+}
+
+#logo {
+    height: 100%;
+}
+
+#form-container {
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+}
+
+.form {
+    width: 100%;
+    height: 33.3%;
+}
+
+.top {
+    background-color: beige;
+}
+
+.mid {
+    background-color: rgb(93, 76, 51);
+    box-shadow: black 100px;
+}
+
+.bottom {
+    background-color: white;
+}
