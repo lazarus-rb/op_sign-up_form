@@ -16,8 +16,59 @@
     </div>
     <div id="form-container">
         <div class="form top"></div>
-        <div class="form mid"></div>
-        <div class="form bottom"></div>
+        <div class="form mid">
+            <form id="registration-form">
+                <div class="form-wrapper">
+                    <p id="c2a" class="form-fields">Sign up!</p>
+                </div>
+                
+                <div class="form-wrapper">
+                    <div class="form-fields">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="first-name" required>
+                    </div>
+                    <div class="form-fields">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="last-name" required>
+                
+                    </div>
+                </div>
+
+                <div class="form-wrapper">
+                    <div class="form-fields">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-fields">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <div class="form-wrapper password">
+                    <div class="form-fields">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <div class="form-fields">
+                        <label for="password">Confirm Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                </div>
+                
+            </form>
+        </div>
+        <div class="form bottom">
+            <div class="bottom-content">
+                <button class="form-submit">Create Account</button>
+            </div>
+
+            <div class="bottom-content">
+                <p>Already have an account? <a href="#">Login</p>
+            </div>
+        </div>
     </div>
 </body>
 </html>
